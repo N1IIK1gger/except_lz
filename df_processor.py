@@ -1,6 +1,6 @@
 import pandas as pd
 
-class DataFrameProcessor: # Имя класса по PEP 8
+class DataFrameProcessor: 
     def __init__(self, file_name):
         self.file_name = file_name 
         self.kolonki = [
